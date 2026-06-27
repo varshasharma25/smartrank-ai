@@ -1,0 +1,55 @@
+team_name: "Revenue Rangers"
+
+primary_contact:
+  name: "Varsha Sharma"
+  email: "varsharma2710@gmail.com"      
+  phone: "+91-8511118739"            
+
+team_members:
+  - name: "Varsha Sharma"
+    email: "varsharma2710@gmail.com"      
+    role: "ML Engineer & Team Lead"
+  - name: "Vallabh Mehrotra"
+    email: "vallabhmehrotra@gmail.com"     
+    role: "Data Engineer"
+ 
+github_repo: "https://github.com/varshasharma25/smartrank-ai.git"  
+
+sandbox_link: ""
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
+
+compute:
+  platform: "Windows Laptop"
+  cpu_cores: 4
+  ram_gb: 8
+  python_version: "3.11"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+ai_tools_used:
+  - "Claude"
+
+ai_usage_summary: |
+  Used Claude for architecture discussion and code review.
+  No candidate data was fed to any LLM during ranking.
+  Ranking is fully offline using TF-IDF and rule-based scoring.
+
+methodology_summary: |
+  SmartRank AI scores 100K candidates across 4 dimensions:
+  AI Skills (25%), Career Match (35%), Experience Fit (20%),
+  and Behavioral Signals (20%). Hard penalties applied for
+  keyword stuffers (non-AI career history with AI skills listed),
+  consulting-only backgrounds (TCS/Infosys/Wipro-only careers),
+  and ghost candidates (inactive 6+ months with low response rate).
+  Processes 100K candidates in ~60 seconds on CPU with no network.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
